@@ -1,0 +1,9 @@
+﻿Build started at 23:07...
+1>------ Build started: Project: Business, Configuration: Debug Any CPU ------
+1>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>Business -> D:\projects\Selin_Qni_Presi\Business\bin\Debug\net8.0\Business.dll
+2>------ Build started: Project: Presentation, Configuration: Debug Any CPU ------
+2>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+2>Presentation -> D:\projects\Selin_Qni_Presi\Presentation\bin\Debug\net8.0-windows\Presentation.dll
+========== Build: 2 succeeded, 0 failed, 1 up-to-date, 0 skipped ==========
+========== Build completed at 23:07 and took 03,012 seconds ==========
